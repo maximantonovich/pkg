@@ -31,7 +31,7 @@ colors::colors(QWidget *parent)
     , ui(new Ui::colors)
 {
     ui->setupUi(this);
-
+    this->setMinimumSize(800, 600);
     QGridLayout* grid = new QGridLayout(this);
 
     color = new QColor();
@@ -49,22 +49,22 @@ colors::colors(QWidget *parent)
     QLabel* saturation = new QLabel("Saturation:");
     QLabel* lightness = new QLabel("Lightness:");
 
-    Red_slider   = make_slider("rgb(0,0,0)", "rgb(255,0,0)");
+    Red_slider = make_slider("rgb(0,0,0)", "rgb(255,0,0)");
     Green_slider = make_slider("rgb(0,0,0)", "rgb(0,255,0)");
-    Blue_slider  = make_slider("rgb(0,0,0)", "rgb(0,0,255)");
+    Blue_slider = make_slider("rgb(0,0,0)", "rgb(0,0,255)");
 
-    Cyan_slider    = make_slider("rgb(255,255,255)", "rgb(0,255,255)");
+    Cyan_slider = make_slider("rgb(255,255,255)", "rgb(0,255,255)");
     Magenta_slider = make_slider("rgb(255,255,255)", "rgb(255,0,255)");
-    Yellow_slider  = make_slider("rgb(255,255,255)", "rgb(255,255,0)");
-    Key_slider     = make_slider("rgb(255,255,255)", "rgb(0,0,0)");
+    Yellow_slider = make_slider("rgb(255,255,255)", "rgb(255,255,0)");
+    Key_slider = make_slider("rgb(255,255,255)", "rgb(0,0,0)");
 
-    Hue_slider        = make_slider("rgb(255,0,0)", "rgb(255,0,0)");
+    Hue_slider = make_slider("rgb(255,0,0)", "rgb(255,0,0)");
     Saturation_slider = make_slider("rgb(128,128,128)", "rgb(255,0,0)");
-    Lightness_slider  = make_slider("rgb(0,0,0)", "rgb(255,255,255)");
+    Lightness_slider = make_slider("rgb(0,0,0)", "rgb(255,255,255)");
 
     Hue_slider->setRange(0, 359);
-    Saturation_slider->setRange(0, 255);
-    Lightness_slider->setRange(0, 255);
+    Saturation_slider->setRange(0, 100);
+    Lightness_slider->setRange(0, 100);
 
 
     Hue_slider->setStyleSheet(
@@ -83,18 +83,18 @@ colors::colors(QWidget *parent)
         "  width: 12px; background: white; border: 1px solid #333;"
         "}");
 
-    red_num   = new QLineEdit();
+    red_num = new QLineEdit();
     green_num = new QLineEdit();
-    blue_num  = new QLineEdit();
+    blue_num = new QLineEdit();
 
-    cyan_num    = new QLineEdit();
+    cyan_num = new QLineEdit();
     magenta_num = new QLineEdit();
-    yellow_num  = new QLineEdit();
-    key_num     = new QLineEdit();
+    yellow_num = new QLineEdit();
+    key_num = new QLineEdit();
 
-    hue_num        = new QLineEdit();
+    hue_num = new QLineEdit();
     saturation_num = new QLineEdit();
-    lightness_num  = new QLineEdit();
+    lightness_num = new QLineEdit();
 
     colorPreview = new QLabel(this);
     colorPreview->setMinimumSize(300, 300);
@@ -494,9 +494,9 @@ HLS colors::rgbToHls(int r, int g, int b)
 {
     HLS out;
 
-    float red   = r / 255.0f;
+    float red = r / 255.0f;
     float green = g / 255.0f;
-    float blue  = b / 255.0f;
+    float blue = b / 255.0f;
 
     float max = std::max({red, green, blue});
     float min = std::min({red, green, blue});
@@ -509,12 +509,16 @@ HLS colors::rgbToHls(int r, int g, int b)
 
         S = delta / (L < 0.5f ? max + min : 2.0f - max - min);
 
-        if      (max == red)   H = (green - blue) / delta;
-        else if (max == green) H = 2.0f + (blue - red) / delta;
-        else                  H = 4.0f + (red - green) / delta;
+        if
+            (max == red)   H = (green - blue) / delta;
+        else if
+            (max == green) H = 2.0f + (blue - red) / delta;
+        else
+            H = 4.0f + (red - green) / delta;
 
         H *= 60.0f;
-        if (H < 0.0f) H += 360.0f;
+        if (H < 0.0f)
+            H += 360.0f;
     }
 
     if (max == min)

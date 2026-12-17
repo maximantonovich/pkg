@@ -1,0 +1,5 @@
+C:/school/course 2/pkg/lab6/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/LetterA3D.dir
+C:/school/course 2/pkg/lab6/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/school/course 2/pkg/lab6/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/school/course 2/pkg/lab6/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/LetterA3D_autogen_timestamp_deps.dir
+C:/school/course 2/pkg/lab6/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/LetterA3D_autogen.dir

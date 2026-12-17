@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "LetterA3D",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "LetterA3D::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LetterA3D-Debug-0657325243e19236fdcf.json",
+					"name" : "LetterA3D",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "LetterA3D_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LetterA3D_autogen-Debug-f512df8186ee5917c82f.json",
+					"name" : "LetterA3D_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "LetterA3D_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LetterA3D_autogen_timestamp_deps-Debug-d378c00517b196fb4c3d.json",
+					"name" : "LetterA3D_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/school/course 2/pkg/lab6/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug",
+		"source" : "C:/school/course 2/pkg/lab6"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

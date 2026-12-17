@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-a0b44bc8759971e16909.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "image_parser",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "image_parser::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-image_parser-Debug-c0b3bfbc4a53e2fab86a.json",
+					"name" : "image_parser",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "image_parser_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-image_parser_autogen-Debug-471f2cbf058e7f1dc8e6.json",
+					"name" : "image_parser_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "image_parser_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-image_parser_autogen_timestamp_deps-Debug-ae400650baa0b8fe91c7.json",
+					"name" : "image_parser_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/school/course 2/pkg/image_parser/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug",
+		"source" : "C:/school/course 2/pkg/image_parser"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

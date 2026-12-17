@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+68cfbd3bae53b9721ebaedc413e3148f CMakeFiles/lab_4_rasterization_autogen
+08e4f966b6c83495d421e36ec8fcb31d lab_4_rasterization_autogen/timestamp
